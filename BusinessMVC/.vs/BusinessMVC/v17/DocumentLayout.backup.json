@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mehin\\source\\repos\\BusinessMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71BBC96F-6A2C-46CC-BB30-78E15FD5ABA3}|BusinessMVC\\BusinessMVC.csproj|c:\\users\\mehin\\source\\repos\\businessmvc\\businessmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71BBC96F-6A2C-46CC-BB30-78E15FD5ABA3}|BusinessMVC\\BusinessMVC.csproj|solutionrelative:businessmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71BBC96F-6A2C-46CC-BB30-78E15FD5ABA3}|BusinessMVC\\BusinessMVC.csproj|c:\\users\\mehin\\source\\repos\\businessmvc\\businessmvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71BBC96F-6A2C-46CC-BB30-78E15FD5ABA3}|BusinessMVC\\BusinessMVC.csproj|solutionrelative:businessmvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71BBC96F-6A2C-46CC-BB30-78E15FD5ABA3}|BusinessMVC\\BusinessMVC.csproj|c:\\users\\mehin\\source\\repos\\businessmvc\\businessmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71BBC96F-6A2C-46CC-BB30-78E15FD5ABA3}|BusinessMVC\\BusinessMVC.csproj|solutionrelative:businessmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71BBC96F-6A2C-46CC-BB30-78E15FD5ABA3}|BusinessMVC\\BusinessMVC.csproj|c:\\users\\mehin\\source\\repos\\businessmvc\\businessmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71BBC96F-6A2C-46CC-BB30-78E15FD5ABA3}|BusinessMVC\\BusinessMVC.csproj|solutionrelative:businessmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71BBC96F-6A2C-46CC-BB30-78E15FD5ABA3}|BusinessMVC\\BusinessMVC.csproj|c:\\users\\mehin\\source\\repos\\businessmvc\\businessmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71BBC96F-6A2C-46CC-BB30-78E15FD5ABA3}|BusinessMVC\\BusinessMVC.csproj|solutionrelative:businessmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mehin\\source\\repos\\BusinessMVC\\BusinessMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "BusinessMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mehin\\source\\repos\\BusinessMVC\\BusinessMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "BusinessMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T20:31:48.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\mehin\\source\\repos\\BusinessMVC\\BusinessMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BusinessMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\mehin\\source\\repos\\BusinessMVC\\BusinessMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BusinessMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T20:31:17.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mehin\\source\\repos\\BusinessMVC\\BusinessMVC\\Program.cs",
+              "RelativeDocumentMoniker": "BusinessMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\mehin\\source\\repos\\BusinessMVC\\BusinessMVC\\Program.cs",
+              "RelativeToolTip": "BusinessMVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T20:25:31.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\mehin\\source\\repos\\BusinessMVC\\BusinessMVC\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "BusinessMVC\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\mehin\\source\\repos\\BusinessMVC\\BusinessMVC\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "BusinessMVC\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T20:25:26.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\mehin\\source\\repos\\BusinessMVC\\BusinessMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BusinessMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\mehin\\source\\repos\\BusinessMVC\\BusinessMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BusinessMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAnJmZmRkWwBoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T20:25:14.562Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

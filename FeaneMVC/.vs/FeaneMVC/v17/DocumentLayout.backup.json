@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|c:\\users\\mehin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\feanemvc\\feanemvc\\views\\home\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|solutionrelative:feanemvc\\views\\home\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|c:\\users\\mehin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\feanemvc\\feanemvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|solutionrelative:feanemvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|c:\\users\\mehin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\feanemvc\\feanemvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|solutionrelative:feanemvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|c:\\users\\mehin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\feanemvc\\feanemvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|solutionrelative:feanemvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|c:\\users\\mehin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\feanemvc\\feanemvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|solutionrelative:feanemvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|c:\\users\\mehin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\feanemvc\\feanemvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|solutionrelative:feanemvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|c:\\users\\mehin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\feanemvc\\feanemvc\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|solutionrelative:feanemvc\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|c:\\users\\mehin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\feanemvc\\feanemvc\\wwwroot\\assets\\js\\jquery-3.4.1.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|solutionrelative:feanemvc\\wwwroot\\assets\\js\\jquery-3.4.1.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|c:\\users\\mehin\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\feanemvc\\feanemvc\\feanemvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{17AD39E0-B600-462D-A480-49DBBEC7C74F}|FeaneMVC\\FeaneMVC.csproj|solutionrelative:feanemvc\\feanemvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Menu.cshtml",
+              "DocumentMoniker": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\Views\\Home\\Menu.cshtml",
+              "RelativeDocumentMoniker": "FeaneMVC\\Views\\Home\\Menu.cshtml",
+              "ToolTip": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\Views\\Home\\Menu.cshtml",
+              "RelativeToolTip": "FeaneMVC\\Views\\Home\\Menu.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T19:13:45.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\Program.cs",
+              "RelativeDocumentMoniker": "FeaneMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\Program.cs",
+              "RelativeToolTip": "FeaneMVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T18:14:50.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "FeaneMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "FeaneMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAALcEAAAAAAAAAAAAALcEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T18:00:22.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FeaneMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FeaneMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T17:31:59.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FeaneMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FeaneMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAHEAAAAAmpmZmdkhwIkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T17:30:45.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "FeaneMVC\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "FeaneMVC\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T17:31:06.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "jquery-3.4.1.min.js",
+              "DocumentMoniker": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\wwwroot\\assets\\js\\jquery-3.4.1.min.js",
+              "RelativeDocumentMoniker": "FeaneMVC\\wwwroot\\assets\\js\\jquery-3.4.1.min.js",
+              "ToolTip": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\wwwroot\\assets\\js\\jquery-3.4.1.min.js",
+              "RelativeToolTip": "FeaneMVC\\wwwroot\\assets\\js\\jquery-3.4.1.min.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-18T18:37:08.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FeaneMVC\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\AppDbContext.cs",
+              "RelativeToolTip": "FeaneMVC\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T17:32:24.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FeaneMVC.csproj",
+              "DocumentMoniker": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\FeaneMVC.csproj",
+              "RelativeDocumentMoniker": "FeaneMVC\\FeaneMVC.csproj",
+              "ToolTip": "C:\\Users\\mehin\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\FeaneMVC\\FeaneMVC\\FeaneMVC.csproj",
+              "RelativeToolTip": "FeaneMVC\\FeaneMVC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-18T17:28:39.447Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
